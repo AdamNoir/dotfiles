@@ -3,13 +3,12 @@
 
 My personal Linux desktop configuration, including Fastfetch customization, terminal fonts, ASCII logos, wallpapers, and profile pictures.
 
-![Desktop Preview](./assets/preview.png)
+![Desktop Preview](./preview.png)
 
 
 ## 📑 Table of Contents
 
-- [Environment](#-environment)
-- [Repository Structure](#-repository-structure)
+- [Environment](#-environment-info)
 - [Installation Guide](#-installation-guide)
   - [Install Nerd Fonts Symbols](#1-install-nerd-fonts-symbols)
   - [Install FiraCode Nerd Font](#2-install-firacode-nerd-font)
@@ -21,34 +20,15 @@ My personal Linux desktop configuration, including Fastfetch customization, term
   - [Wallpapers](#-wallpapers)
 - [License](#-license)
 
-## 🖥️ Environment
+## 🖥️ Environment Info
 
 | Component | Configuration |
 |---|---|
-| **Operating System** | Ubuntu |
-| **Terminal Emulator** | Ptyxis / GNOME Terminal |
-| **Shell** | Zsh |
+| **Operating System** | [Ubuntu 26.04 LTS](https://ubuntu.com/download/desktop) |
+| **Terminal Emulator** | [Kitty](https://sw.kovidgoyal.net/kitty/) |
+| **Shell** | [Zsh](https://ohmyz.sh/) |
 | **System Information Tool** | [Fastfetch](https://github.com/fastfetch-cli/fastfetch) |
-| **Font** | FiraCode Nerd Font |
 
-## 📁 Repository Structure
-
-```text
-└── dotfiles/
-    ├── assets/
-    │   ├── wallpapers/
-    │   │   ├── Anime/
-    │   │   │   └── wall-1.png
-    │   │   └── Lain/
-    │   │       └── wall-2.png
-    │   ├── profile-pics/
-    │   │   └── pic-1.png
-    │   └── ascii-logos/
-    │       └── logo-1.txt
-    └── fastfetch/
-        └── config.jsonc
-
-```
 
 ## 🚀 Installation Guide
 
@@ -150,33 +130,44 @@ This section documents the themes, extensions, and visual assets used in my desk
 
 ### 🎨 Icon Theme
 
-- **Name:** Colloid icon theme
-- **Source:** [Official Download Page](https://github.com/vinceliuice/Colloid-icon-theme)
+- **Name:** Reversal icon theme
+- **Source:** [Official Download Page](https://www.gnome-look.org/p/1340791)
 - **Installation:** Install the theme and select it using GNOME Tweaks.
+
+### 🎨 Wallpaper
+
+- **Name:** wallpaper_001.png
+- **Source:** [ Get here](./wallpapers/Dracula/wallpaper_001.png)
 
 ### 🧩 GNOME Extensions
 
 | Extension | Description | Source |
 |---|---|---|
-| Dash to Panel | An icon taskbar for the Gnome Shell. | [GNOME Extensions](https://extensions.gnome.org/extension/1160/dash-to-panel/) |
+| GlideDock | A butter-smooth application dock for GNOME | [Github](https://github.com/bquangthien25-hub/GlideDock) |
+| Blur my Shell | Adds a blur look to different parts of GNOME | [Gnome Extensions](https://extensions.gnome.org/extension/3193/blur-my-shell/) |
+| Extension List | Manage extensions from the top panel | [Gnome Extensions](https://extensions.gnome.org/extension/3088/extension-list/) |
 
 
 ### 🖼️ Wallpapers
 
-My wallpapers are stored in `assets/wallpapers/`.
+My wallpapers are organized by category inside `wallpapers/` (with previews in `assets/wallpapers/`):
 
-- **Preview:** [Wallpaper Source](./assets/wallpapers/Anime/wall-14.jpg)
-- **Credits:** Original authors are credited whenever applicable.
+* **Dracula:** Wallpapers following the Dracula color scheme.
+* **Anime:** Anime-themed wallpapers.
+* **Anime Minimal:** Clean and minimalist wallpapers.
+* **Lain:** *Serial Experiments Lain* inspired wallpapers.
 
 
-## ⚙️ Customization
+| Dracula | Anime |
+| :---: | :---: |
+| <a href="./wallpapers/Dracula/"><img src="./wallpapers/Dracula/wallpaper_007.png" height="200" alt="Dracula preview" /></a> | <a href="./wallpapers/Anime/"><img src="./wallpapers/Anime/wallpaper_006.png" height="200" alt="Anime preview" /></a> |
 
-You can personalize this setup by modifying the following resources:
+| Anime Minimal | Lain |
+| :---: | :---: |
+| <a href="./wallpapers/minimal%20anime%20wallpapers/"><img src="./wallpapers/minimal%20anime%20wallpapers/wallpaper_001.png" height="200" alt="Anime Minimal preview" /></a> | <a href="./wallpapers/Lain/"><img src="./wallpapers/Lain/wallpaper_002.webp" height="200" alt="Lain preview" /></a> |
 
-- **Wallpapers:** Store your preferred desktop backgrounds in `assets/wallpapers/`.
-- **Profile Pictures:** Keep your custom profile images in `assets/profile-pics/`.
-- **ASCII Logos:** Add your own ASCII artwork to `assets/ascii-logos/` and update the Fastfetch configuration accordingly.
-- **Fastfetch:** Edit `fastfetch/config.jsonc` to customize the displayed system information and logo.
+**Credits:** Original authors are credited whenever applicable.
+
 
 ## 📝 Notes
 
