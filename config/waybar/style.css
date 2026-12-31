@@ -1,0 +1,319 @@
+/* ==========================================
+   PROTO SCHEME DARK
+   Inspired by The Protostar
+   ========================================== */
+
+/* Base colors */
+
+@define-color bg       #151218;
+@define-color surface  #302637;
+@define-color surface2 #403249;
+@define-color fg       #F5EAF2;
+@define-color white    #D9CAD7;
+@define-color gray     #64546C;
+@define-color border   #403249;
+@define-color muted    #A99AAF;
+
+/* Accent colors */
+
+@define-color magenta  #D946A8;
+@define-color pink     #FF4FA3;
+@define-color rose     #FF85C1;
+@define-color purple   #C5A3E8;
+
+/* Semantic colors */
+
+@define-color red      #FF647C;
+@define-color green    #9DD6B5;
+@define-color yellow   #F5CE8A;
+@define-color blue     #91B9F5;
+
+/* Bright colors */
+
+@define-color bright_red    #FF8D9F;
+@define-color bright_green  #B9E8CB;
+@define-color bright_yellow #FFE0AC;
+@define-color bright_blue   #B6D0FF;
+
+
+/* ==========================================
+   GLOBAL
+   ========================================== */
+
+* {
+    font-family: "Google Sans Code", "FontAwesome", monospace;
+    font-size: 12px;
+    font-weight: bold;
+
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+
+    text-shadow: none;
+    box-shadow: none;
+}
+
+
+/* ==========================================
+   MAIN BAR
+   ========================================== */
+
+window#waybar {
+    background: @bg;
+    color: @fg;
+
+    border: 1px solid @magenta;
+    border-radius: 9px;
+}
+
+.modules-left {
+    margin: 4px 0 4px 5px;
+}
+
+.modules-center {
+    margin: 4px 0;
+}
+
+.modules-right {
+    margin: 4px 5px 4px 0;
+}
+
+
+/* ==========================================
+   APPLICATION LAUNCHER
+   ========================================== */
+
+#custom-launcher {
+    background: @magenta;
+    color: @bg;
+
+    font-size: 16px;
+    padding: 0 12px;
+
+    border-radius: 4px;
+}
+
+#custom-launcher:hover {
+    background: @pink;
+}
+
+
+/* ==========================================
+   WORKSPACES
+   ========================================== */
+
+#workspaces {
+    background: @surface;
+    border: 1px solid @border;
+    border-radius: 5px;
+
+    padding: 2px;
+}
+
+#workspaces button {
+    background: transparent;
+    color: @fg;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    min-width: 16px;
+    padding: 0 6px;
+    margin: 0 1px;
+
+    border-radius: 3px;
+}
+
+#workspaces button.persistent {
+    color: @muted;
+}
+
+#workspaces button:hover {
+    background: @surface2;
+    color: @rose;
+}
+
+#workspaces button.focused {
+    background: @magenta;
+    color: @bg;
+}
+
+#workspaces button.urgent {
+    background: @red;
+    color: @bg;
+}
+
+
+/* ==========================================
+   ACTIVE WINDOW
+   ========================================== */
+
+#window {
+    color: @white;
+    padding: 0 10px;
+    font-weight: normal;
+}
+
+
+/* ==========================================
+   SYSTEM MODULES
+   ========================================== */
+
+#pulseaudio,
+#network,
+#memory,
+#cpu,
+#temperature,
+#battery,
+#clock {
+    background: @bg;
+
+    border: 1px solid @border;
+    border-radius: 4px;
+
+    padding: 0 2px;
+}
+
+
+/* Audio */
+
+#pulseaudio {
+    color: @rose;
+    border-color: @rose;
+}
+
+
+/* Network */
+
+#network {
+    color: @green;
+    border-color: @green;
+}
+
+
+/* Memory */
+
+#memory {
+    color: @purple;
+    border-color: @purple;
+}
+
+
+/* Processor */
+
+#cpu {
+    color: @blue;
+    border-color: @blue;
+}
+
+
+/* Temperature */
+
+#temperature {
+    color: @yellow;
+    border-color: @yellow;
+}
+
+
+/* Battery */
+
+#battery {
+    color: @green;
+    border-color: @green;
+}
+
+#battery.charging {
+    color: @bright_green;
+    border-color: @bright_green;
+}
+
+
+/* Clock */
+
+#clock {
+    color: @pink;
+    border-color: @pink;
+}
+
+
+/* ==========================================
+   WARNING STATES
+   ========================================== */
+
+#network.disconnected,
+#temperature.critical,
+#battery.critical,
+#pulseaudio.muted {
+    color: @red;
+    border-color: @red;
+}
+
+#battery.warning {
+    color: @yellow;
+    border-color: @yellow;
+}
+
+
+/* ==========================================
+   SYSTEM TRAY
+   ========================================== */
+
+#tray {
+    background: @surface;
+
+    padding: 0 8px;
+    border-radius: 4px;
+}
+
+#tray > .needs-attention {
+    background: @red;
+}
+
+
+/* ==========================================
+   SWAY MODE
+   ========================================== */
+
+#mode {
+    background: @purple;
+    color: @bg;
+
+    padding: 0 8px;
+    border-radius: 4px;
+}
+
+
+/* ==========================================
+   POWER BUTTON
+   ========================================== */
+
+#custom-power {
+    color: @red;
+    background: transparent;
+
+    font-size: 16px;
+    padding: 0 10px;
+
+    border-radius: 4px;
+}
+
+#custom-power:hover {
+    color: @bg;
+    background: @red;
+}
+
+
+/* ==========================================
+   TOOLTIPS
+   ========================================== */
+
+tooltip {
+    background: @surface;
+
+    border: 1px solid @magenta;
+    border-radius: 6px;
+}
+
+tooltip label {
+    color: @fg;
+}

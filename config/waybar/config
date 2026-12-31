@@ -1,0 +1,128 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 34,
+    "spacing": 5,
+
+    "margin-top": 8,
+    "margin-left": 10,
+    "margin-right": 10,
+    "margin-bottom": 0,
+
+    "modules-left": [
+        "custom/launcher",
+        "sway/workspaces",
+        "sway/mode"
+    ],
+
+    "modules-center": [
+        "sway/window"
+    ],
+
+    "modules-right": [
+        "tray",
+        "pulseaudio",
+        "network",
+        "memory",
+        "cpu",
+        "temperature",
+        "battery",
+        "clock",
+        "custom/power"
+    ],
+
+    "custom/launcher": {
+        "format": "",
+        "tooltip": false,
+        "on-click": "fuzzel"
+    },
+
+    "sway/workspaces": {
+        "disable-scroll": true,
+        "format": "{name}",
+        "persistent-workspaces": {
+            "1": [],
+            "2": [],
+            "3": [],
+            "4": [],
+            "5": [],
+            "6": [],
+            "7": [],
+            "8": [],
+            "9": [],
+            "10": []
+        }
+    },
+
+    "sway/window": {
+        "max-length": 30
+    },
+
+    "sway/mode": {
+        "format": "{}"
+    },
+
+    "pulseaudio": {
+        "format": "<span background='#FF85C1' foreground='#151218'> {icon} </span> {volume}% ",
+        "format-muted": "<span background='#FF647C' foreground='#151218'>  </span> MUTE ",
+        "format-icons": {
+            "default": ["", "", ""]
+        },
+        "on-click": "pavucontrol",
+        "scroll-step": 5
+    },
+
+    "network": {
+        "format-wifi": "<span background='#9DD6B5' foreground='#151218'>  </span> {signalStrength}% ",
+        "format-ethernet": "<span background='#9DD6B5' foreground='#151218'>  </span> ETH ",
+        "format-disconnected": "<span background='#FF647C' foreground='#151218'>  </span> OFF ",
+        "tooltip-format-wifi": "{essid}\n{ipaddr}",
+        "on-click": "nm-connection-editor"
+    },
+
+    "memory": {
+        "format": "<span background='#C5A3E8' foreground='#151218'>  </span> {}% ",
+        "interval": 5,
+        "on-click": "foot btop"
+    },
+
+    "cpu": {
+        "format": "<span background='#91B9F5' foreground='#151218'>  </span> {usage}% ",
+        "interval": 5,
+        "on-click": "foot btop"
+    },
+
+    "temperature": {
+        "format": "<span background='#F5CE8A' foreground='#151218'>  </span> {temperatureC}° ",
+        "critical-threshold": 80
+    },
+
+    "battery": {
+        "format": "<span background='#9DD6B5' foreground='#151218'> {icon} </span> {capacity}% ",
+        "format-charging": "<span background='#B9E8CB' foreground='#151218'>  </span> {capacity}% ",
+        "format-icons": ["", "", "", "", ""],
+        "states": {
+            "warning": 30,
+            "critical": 15
+        },
+        "format-warning": "<span background='#F5CE8A' foreground='#151218'> {icon} </span> {capacity}% ",
+        "format-critical": "<span background='#FF647C' foreground='#151218'> {icon} </span> {capacity}% "
+    },
+
+    "clock": {
+        "format": "<span background='#FF4FA3' foreground='#151218'>  </span> {:%H:%M} ",
+        "format-alt": "<span background='#FF4FA3' foreground='#151218'>  </span> {:%d/%m/%Y} ",
+        "tooltip-format": "{:%A, %d %B %Y}"
+    },
+
+    "tray": {
+        "spacing": 8
+    },
+
+    "custom/power": {
+        "format": "",
+        "tooltip": true,
+        "tooltip-format": "Menú de energía",
+        "on-click": "~/.local/bin/power-menu"
+    }
+}

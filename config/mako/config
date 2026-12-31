@@ -1,0 +1,22 @@
+
+font=Google Sans Code 10
+background-color=#282828
+text-color=#ebdbb2
+border-color=#b8bb26
+progress-color=over #504945
+
+width=350
+height=120
+margin=12
+padding=12
+border-size=2
+border-radius=5
+
+default-timeout=5000
+anchor=top-right
+max-visible=3
+
+[urgency=high]
+border-color=#fb4934
+default-timeout=0
+
